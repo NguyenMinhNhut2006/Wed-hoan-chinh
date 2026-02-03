@@ -1,0 +1,20 @@
+
+    .gioithieu{
+        border-radius: 10px;/*bo gốc của nút*/
+    }
+    .muctieu{
+               border-radius: 10px; 
+    }
+     .hinh-ndung{
+display: flex; 
+justify-content: center; /* căn giữa ngang */
+
+    }
+    .hinh{
+        width: 450px; 
+        border-radius:5%;  
+    }
+    .noidung{
+text-align:left;
+    }
+  
